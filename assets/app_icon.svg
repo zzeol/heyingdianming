@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B8BFF"/>
+      <stop offset="0.55" stop-color="#1266F0"/>
+      <stop offset="1" stop-color="#083BA8"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCEBFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 圆角方形徽章底 -->
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#sheen)"/>
+  <rect x="12" y="12" width="232" height="232" rx="50" fill="none"
+        stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3"/>
+
+  <!-- 合影中的两侧人物（退后一层） -->
+  <g fill="#A9CFFF">
+    <circle cx="67" cy="122" r="21"/>
+    <path d="M30 186 C30 162 45 150 67 150 C89 150 104 162 104 186 Z"/>
+    <circle cx="189" cy="122" r="21"/>
+    <path d="M152 186 C152 162 167 150 189 150 C211 150 226 162 226 186 Z"/>
+  </g>
+
+  <!-- 中间人物（高亮，被点名） -->
+  <g fill="url(#mid)">
+    <circle cx="128" cy="104" r="27"/>
+    <path d="M82 186 C82 157 100 142 128 142 C156 142 174 157 174 186 Z"/>
+  </g>
+
+  <!-- 人脸检测四角取景框 -->
+  <g fill="none" stroke="#6BF0FF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 90 V68 H116"/>
+    <path d="M140 68 H162 V90"/>
+    <path d="M94 118 V140 H116"/>
+    <path d="M140 140 H162 V118"/>
+  </g>
+
+  <!-- 姓名标签牌（与人物之间留一线蓝色间隙，层次更清楚） -->
+  <rect x="84" y="192" width="88" height="30" rx="12" fill="#FFFFFF"/>
+  <circle cx="102" cy="207" r="5" fill="#1266F0"/>
+  <rect x="115" y="203" width="42" height="8" rx="4" fill="#1266F0" opacity="0.85"/>
+</svg>

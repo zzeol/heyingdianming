@@ -1,0 +1,35 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# 构建产物与中间文件
+build/
+dist/
+*.spec.bak
+tools/build/file_version_info.txt
+
+# 随安装包自带的第三方 NSIS 工具链（使用时由系统或 Chocolatey 提供）
+tools/nsis/
+
+# 本地演示/截图/临时预览脚本
+_demo/
+界面预览_*.png
+界面预览_*.miora
+tools/_preview_*.py
+
+# 项目运行数据（用户照片与名单，永不入库；仅根目录，不影响内置示例）
+/photos/
+/logs/
+/导出结果/
+/project.json
+*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
