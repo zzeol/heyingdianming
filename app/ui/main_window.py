@@ -34,7 +34,7 @@ from ..core.export import (
 from ..core.log import attach_project_log, detach_project_log, get_logger
 from ..core.project import Project, clear_project, transfer_names
 from ..core.roster import parse_roster
-from ..version import APP_NAME, AUTHOR, WINDOW_TITLE, version_tag
+from ..version import APP_NAME, AUTHOR, version_tag
 from .app_icon import window_icon
 from .canvas import Canvas
 from .export_dialog import ExportResultDialog
@@ -47,7 +47,7 @@ ROSTER_FILTER = "名单 (*.xlsx *.csv *.txt)"
 class MainWindow(QMainWindow):
     def __init__(self, parent=None):
         super().__init__(parent)
-        self.setWindowTitle(WINDOW_TITLE)
+        self.setWindowTitle(APP_NAME)
         self.setWindowIcon(window_icon())
         self.resize(1200, 760)
         self.project: Project | None = None

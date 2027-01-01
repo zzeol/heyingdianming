@@ -217,7 +217,7 @@ class M3GuiTests(unittest.TestCase):
             encoding="utf-8"))
 
     def test_export_actions_exist(self):
-        self.assertEqual(self.window.windowTitle(), "合影大点名")
+        self.assertEqual(self.window.windowTitle(), "合影点名")
         self.assertTrue(self.window.act_export.isEnabled())
         self.assertTrue(self.window.act_csv.isCheckable())
         self.assertFalse(self.window.act_csv.isChecked())
