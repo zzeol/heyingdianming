@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
-from app.version import APP_NAME, AUTHOR, COPYRIGHT, version_tag  # noqa: E402
+from app.version import APP_NAME, AUTHOR, COPYRIGHT, WINDOW_TITLE, version_tag  # noqa: E402
 import selfcheck  # noqa: E402
 
 
@@ -54,7 +54,7 @@ class AuthorUiTests(unittest.TestCase):
         self.assertIn(f"作者：{AUTHOR}", text)
         self.assertIn(APP_NAME, text)
         self.assertIn(version_tag(), text)
-        self.assertEqual(w.windowTitle(), APP_NAME)
+        self.assertEqual(w.windowTitle(), WINDOW_TITLE)
 
 
 class AuthorPackagingTests(unittest.TestCase):
