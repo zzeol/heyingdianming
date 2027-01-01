@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
-from app.version import (APP_NAME, WINDOW_TITLE, __version__, file_version,  # noqa: E402
+from app.version import (APP_NAME, __version__, file_version,  # noqa: E402
                          file_version_tuple, version_tag, version_tuple)
 import selfcheck  # noqa: E402
 
@@ -100,7 +100,7 @@ class VersionUiTests(unittest.TestCase):
         from app.ui.main_window import MainWindow
         w = MainWindow()
         self.addCleanup(w.close)
-        self.assertEqual(w.windowTitle(), WINDOW_TITLE)
+        self.assertEqual(w.windowTitle(), APP_NAME)
         self.assertEqual(w.version_label.text(), version_tag())
         self.assertIn(version_tag(), w.about_text())
         self.assertIn(APP_NAME, w.about_text())

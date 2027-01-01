@@ -14,7 +14,6 @@ from __future__ import annotations
 import re
 
 APP_NAME = "合影点名"
-WINDOW_TITLE = "合影大点名"  # 主窗口标题，与产品名独立
 AUTHOR = "荆水龙泉"
 __version__ = "1.0.0"
 COPYRIGHT = f"Copyright (C) 2026 {AUTHOR}"
